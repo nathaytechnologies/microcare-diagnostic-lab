@@ -1,0 +1,209 @@
+/* ===========================
+   APPOINTMENT PAGE
+=========================== */
+
+.appointment-page{
+    padding:120px 8%;
+    min-height:100vh;
+    background:linear-gradient(135deg,#f7fcff,#eef8ff);
+}
+
+.appointment-container{
+    max-width:1400px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:70px;
+    align-items:center;
+}
+
+/* LEFT */
+
+.appointment-tag{
+    display:inline-block;
+    padding:10px 24px;
+    border-radius:40px;
+    background:#dff8fa;
+    color:#00b7c2;
+    font-weight:600;
+    margin-bottom:20px;
+}
+
+.appointment-left h1{
+    font-size:55px;
+    color:#14395b;
+    margin-bottom:20px;
+    line-height:1.2;
+}
+
+.appointment-left h1 span{
+    color:#00c4cc;
+}
+
+.appointment-left p{
+    color:#666;
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+.info-box{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    background:#fff;
+    padding:18px 22px;
+    border-radius:16px;
+    margin-bottom:18px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.35s;
+}
+
+.info-box:hover{
+    transform:translateX(8px);
+}
+
+.info-box svg{
+    font-size:28px;
+    color:#00c4cc;
+}
+
+.info-box h3{
+    color:#14395b;
+    margin-bottom:4px;
+}
+
+.info-box p{
+    margin:0;
+    color:#777;
+    font-size:15px;
+}
+
+/* FORM */
+
+.appointment-form{
+    background:rgba(255,255,255,.9);
+    backdrop-filter:blur(20px);
+    padding:45px;
+    border-radius:25px;
+    box-shadow:0 25px 60px rgba(0,0,0,.1);
+}
+
+.appointment-form h2{
+    color:#14395b;
+    margin-bottom:30px;
+    text-align:center;
+}
+
+.appointment-form form{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+.appointment-form input,
+.appointment-form select,
+.appointment-form textarea{
+
+    width:100%;
+    padding:16px 18px;
+    border:1px solid #ddd;
+    border-radius:12px;
+    font-size:15px;
+    outline:none;
+    transition:.3s;
+    font-family:inherit;
+
+}
+
+.appointment-form input:focus,
+.appointment-form select:focus,
+.appointment-form textarea:focus{
+
+    border-color:#00c4cc;
+    box-shadow:0 0 0 4px rgba(0,196,204,.15);
+
+}
+
+.appointment-form textarea{
+
+    resize:none;
+
+}
+
+.appointment-form button{
+
+    background:#00c4cc;
+    color:#fff;
+    border:none;
+    padding:16px;
+    border-radius:12px;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+    font-weight:600;
+
+}
+
+.appointment-form button:hover{
+
+    background:#14395b;
+    transform:translateY(-4px);
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+.appointment-container{
+
+grid-template-columns:1fr;
+
+}
+
+.appointment-left{
+
+text-align:center;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.appointment-page{
+
+padding:100px 5%;
+
+}
+
+.appointment-left h1{
+
+font-size:40px;
+
+}
+
+.appointment-form{
+
+padding:30px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.appointment-left h1{
+
+font-size:32px;
+
+}
+
+.appointment-form{
+
+padding:22px;
+
+}
+
+}

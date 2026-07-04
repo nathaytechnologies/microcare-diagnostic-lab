@@ -1,0 +1,262 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Montserrat',sans-serif;
+}
+
+.navbar{
+    position:fixed;
+    top:20px;
+    left:50%;
+    transform:translateX(-50%);
+    width:92%;
+    max-width:1250px;
+    z-index:999;
+    transition:.4s;
+}
+
+.navbar.scrolled{
+
+    top:10px;
+
+}
+
+.nav-container{
+
+    background:rgba(255,255,255,.85);
+    backdrop-filter:blur(20px);
+
+    border-radius:60px;
+
+    padding:15px 30px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+}
+
+.logo img{
+
+    height:60px;
+
+}
+
+.nav-links{
+
+    display:flex;
+    list-style:none;
+    gap:35px;
+
+}
+
+.nav-links a{
+
+    text-decoration:none;
+    color:#17395C;
+    font-weight:600;
+    transition:.3s;
+
+}
+
+.nav-links a:hover{
+
+    color:#00B8C7;
+
+}
+
+.nav-right{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+}
+
+.book-btn{
+
+    background:linear-gradient(135deg,#00C4CC,#009CA8);
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:13px 24px;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.book-btn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+.whatsapp-btn{
+
+    width:50px;
+    height:50px;
+
+    background:#25D366;
+
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    color:white;
+
+    font-size:24px;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+    box-shadow:0 8px 20px rgba(37,211,102,.35);
+
+}
+
+.whatsapp-btn:hover{
+
+    transform:scale(1.12);
+
+}
+
+.menu-btn{
+
+    display:none;
+
+    border:none;
+    background:none;
+
+    font-size:24px;
+
+    color:#17395C;
+
+    cursor:pointer;
+
+}
+
+/* Mobile */
+
+@media(max-width:992px){
+
+.nav-links{
+
+position:absolute;
+
+top:90px;
+
+left:0;
+
+width:100%;
+
+background:white;
+
+border-radius:20px;
+
+padding:25px;
+
+display:none;
+
+flex-direction:column;
+
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+}
+
+.nav-links.active{
+
+display:flex;
+
+}
+
+.menu-btn{
+
+display:block;
+
+}
+
+.book-btn{
+
+display:none;
+
+}
+
+.logo img{
+
+height:50px;
+
+}
+
+}
+/* Logo Section */
+
+.logo-section{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    text-decoration:none;
+}
+
+.logo{
+    width:58px;
+    height:58px;
+    object-fit:contain;
+}
+
+.logo-text{
+    display:flex;
+    flex-direction:column;
+    line-height:1.1;
+}
+
+.logo-text h2{
+    font-size:24px;
+    color:#14395b;
+    font-weight:800;
+    margin:0;
+}
+
+.logo-text span{
+    font-size:15px;
+    color:#00c4cc;
+    font-weight:600;
+    letter-spacing:1px;
+}
+.primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 28px;
+  background: #00c4cc;
+  color: #fff;
+  border-radius: 50px;
+  text-decoration: none;   /* Underline remove */
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.primary-btn:hover {
+  background: #14395b;
+  color: #fff;
+  text-decoration: none;   /* Hover par bhi underline nahi */
+}
