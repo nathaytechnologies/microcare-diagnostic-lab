@@ -1,89 +1,294 @@
+/* ==========================================
+   CTA SECTION
+========================================== */
+
 .cta{
+
     position:relative;
+
     padding:120px 8%;
+
     background:linear-gradient(135deg,#0b5d72,#00c4cc);
+
     text-align:center;
+
     overflow:hidden;
+
 }
 
 .cta-overlay{
+
     position:absolute;
+
     inset:0;
+
     background:rgba(0,0,0,.15);
+
 }
 
 .cta-content{
+
     position:relative;
+
     z-index:2;
+
     max-width:850px;
+
     margin:auto;
-    color:white;
+
+    color:#fff;
+
 }
 
+/* ==========================================
+   TEXT
+========================================== */
+
 .cta span{
+
+    display:inline-block;
+
     letter-spacing:2px;
+
     font-weight:700;
+
+    font-size:15px;
+
+    margin-bottom:15px;
+
 }
 
 .cta h2{
+
     font-size:52px;
+
+    line-height:1.2;
+
     margin:25px 0;
+
 }
 
 .cta p{
-    line-height:32px;
-    margin-bottom:40px;
+
     font-size:18px;
+
+    line-height:32px;
+
+    margin-bottom:40px;
+
 }
 
+/* ==========================================
+   BUTTONS
+========================================== */
+
 .cta-buttons{
+
     display:flex;
+
     justify-content:center;
+
+    align-items:center;
+
     gap:20px;
+
     flex-wrap:wrap;
+
 }
 
 .btn-primary,
 .btn-secondary{
 
-padding:16px 35px;
+    display:inline-flex;
 
-border-radius:40px;
+    justify-content:center;
 
-text-decoration:none;
+    align-items:center;
 
-font-weight:600;
+    padding:16px 35px;
 
-transition:.3s;
+    border-radius:50px;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    font-size:16px;
+
+    transition:.35s;
 
 }
 
 .btn-primary{
 
-background:white;
+    background:#fff;
 
-color:#0099a8;
+    color:#0099a8;
 
-}
-
-.btn-secondary{
-
-border:2px solid white;
-
-color:white;
+    box-shadow:0 12px 30px rgba(255,255,255,.2);
 
 }
 
 .btn-primary:hover{
 
-transform:translateY(-5px);
+    transform:translateY(-5px);
+
+}
+
+.btn-secondary{
+
+    border:2px solid #fff;
+
+    color:#fff;
 
 }
 
 .btn-secondary:hover{
 
-background:white;
+    background:#fff;
 
-color:#0099a8;
+    color:#0099a8;
+
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width:992px){
+
+.cta{
+
+    padding:90px 5%;
+
+}
+
+.cta h2{
+
+    font-size:42px;
+
+}
+
+.cta p{
+
+    font-size:16px;
+
+    line-height:30px;
+
+}
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width:768px){
+
+.cta{
+
+    padding:70px 20px;
+
+}
+
+.cta span{
+
+    font-size:13px;
+
+}
+
+.cta h2{
+
+    font-size:32px;
+
+}
+
+.cta p{
+
+    font-size:15px;
+
+    line-height:28px;
+
+}
+
+.cta-buttons{
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.btn-primary,
+.btn-secondary{
+
+    width:100%;
+
+    max-width:320px;
+
+}
+
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width:480px){
+
+.cta{
+
+    padding:60px 16px;
+
+}
+
+.cta h2{
+
+    font-size:28px;
+
+}
+
+.cta p{
+
+    font-size:14px;
+
+    line-height:26px;
+
+}
+
+.btn-primary,
+.btn-secondary{
+
+    padding:14px 20px;
+
+    font-size:15px;
+
+}
+
+}
+
+/* ==========================================
+   LARGE DESKTOP
+========================================== */
+
+@media (min-width:1600px){
+
+.cta-content{
+
+    max-width:1000px;
+
+}
+
+.cta h2{
+
+    font-size:60px;
+
+}
+
+.cta p{
+
+    font-size:20px;
+
+}
 
 }

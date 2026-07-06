@@ -1,3 +1,7 @@
+/* ==========================================
+   PACKAGES SECTION
+========================================== */
+
 .packages{
     padding:100px 8%;
     background:#ffffff;
@@ -8,23 +12,37 @@
     margin:auto;
 }
 
+/* ==========================================
+   HEADER
+========================================== */
+
 .section-tag{
+    display:inline-block;
     color:#00c4cc;
     font-weight:700;
     letter-spacing:2px;
+    font-size:15px;
+    margin-bottom:15px;
 }
 
 .packages h2{
     font-size:48px;
     color:#14395b;
     margin:20px 0;
+    line-height:1.2;
 }
 
 .section-description{
     color:#666;
-    max-width:650px;
+    max-width:680px;
+    line-height:30px;
+    font-size:16px;
     margin-bottom:60px;
 }
+
+/* ==========================================
+   GRID
+========================================== */
 
 .packages-grid{
     display:grid;
@@ -32,131 +50,352 @@
     gap:35px;
 }
 
+/* ==========================================
+   CARD
+========================================== */
+
 .package-card{
 
     position:relative;
 
-    background:white;
+    background:#fff;
 
     border-radius:25px;
 
     padding:45px 35px;
 
-    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
 
-    transition:.4s;
+    transition:.35s;
 
 }
 
 .package-card:hover{
 
-transform:translateY(-10px);
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
 
 }
 
+/* ==========================================
+   FEATURED CARD
+========================================== */
+
 .featured{
 
-background:linear-gradient(135deg,#00c4cc,#0099a8);
+    background:linear-gradient(135deg,#00c4cc,#0099a8);
 
-color:white;
+    color:#fff;
 
 }
 
 .popular{
 
-position:absolute;
+    position:absolute;
 
-top:-15px;
+    top:-15px;
+    right:25px;
 
-right:25px;
+    background:#14395b;
 
-background:#14395b;
+    color:#fff;
 
-color:white;
+    padding:8px 18px;
 
-padding:8px 18px;
+    border-radius:30px;
 
-border-radius:30px;
+    font-size:12px;
 
-font-size:12px;
+    font-weight:600;
 
 }
 
+/* ==========================================
+   TEXT
+========================================== */
+
 .package-card h3{
 
-font-size:28px;
+    font-size:28px;
 
-margin-bottom:15px;
+    margin-bottom:15px;
 
 }
 
 .package-card h1{
 
-font-size:52px;
+    font-size:52px;
 
-margin-bottom:30px;
+    margin-bottom:30px;
+
+    font-weight:800;
 
 }
 
 .package-card ul{
 
-list-style:none;
+    list-style:none;
 
-margin-bottom:30px;
+    margin-bottom:30px;
 
 }
 
 .package-card li{
 
-display:flex;
+    display:flex;
 
-gap:12px;
+    align-items:center;
 
-margin:16px 0;
+    gap:12px;
 
-align-items:center;
+    margin:16px 0;
+
+    font-size:15px;
 
 }
 
+.package-card li svg{
+
+    color:#00c4cc;
+
+    flex-shrink:0;
+
+}
+
+.featured li svg{
+
+    color:#fff;
+
+}
+
+/* ==========================================
+   BUTTON
+========================================== */
+
 .package-card button{
 
-width:100%;
+    width:100%;
 
-padding:15px;
+    padding:15px;
 
-border:none;
+    border:none;
 
-border-radius:40px;
+    border-radius:40px;
 
-background:#00c4cc;
+    background:#00c4cc;
 
-color:white;
+    color:#fff;
 
-font-size:17px;
+    font-size:16px;
 
-cursor:pointer;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.package-card button:hover{
+
+    transform:translateY(-3px);
 
 }
 
 .featured button{
 
-background:white;
+    background:#fff;
 
-color:#0099a8;
+    color:#0099a8;
 
 }
 
-@media(max-width:992px){
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width:992px){
+
+.packages{
+
+    padding:80px 5%;
+
+}
 
 .packages-grid{
 
-grid-template-columns:1fr;
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
 
 }
 
 .packages h2{
 
-font-size:36px;
+    font-size:38px;
+
+}
+
+.section-description{
+
+    font-size:15px;
+
+}
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width:768px){
+
+.packages{
+
+    padding:70px 20px;
+
+}
+
+.packages-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.packages h2{
+
+    font-size:32px;
+
+}
+
+.section-description{
+
+    font-size:15px;
+
+    line-height:28px;
+
+    margin-bottom:40px;
+
+}
+
+.package-card{
+
+    padding:30px 25px;
+
+    text-align:center;
+
+}
+
+.package-card li{
+
+    justify-content:center;
+
+}
+
+.popular{
+
+    right:18px;
+
+}
+
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width:480px){
+
+.packages{
+
+    padding:60px 16px;
+
+}
+
+.section-tag{
+
+    font-size:13px;
+
+}
+
+.packages h2{
+
+    font-size:28px;
+
+}
+
+.section-description{
+
+    font-size:14px;
+
+    line-height:26px;
+
+}
+
+.package-card{
+
+    padding:25px 20px;
+
+    border-radius:20px;
+
+}
+
+.package-card h3{
+
+    font-size:24px;
+
+}
+
+.package-card h1{
+
+    font-size:42px;
+
+}
+
+.package-card li{
+
+    font-size:14px;
+
+}
+
+.package-card button{
+
+    padding:14px;
+
+    font-size:15px;
+
+}
+
+}
+
+/* ==========================================
+   LARGE DESKTOP
+========================================== */
+
+@media (min-width:1600px){
+
+.container{
+
+    max-width:1450px;
+
+}
+
+.packages h2{
+
+    font-size:56px;
+
+}
+
+.package-card{
+
+    padding:50px 40px;
+
+}
+
+.package-card h1{
+
+    font-size:60px;
 
 }
 

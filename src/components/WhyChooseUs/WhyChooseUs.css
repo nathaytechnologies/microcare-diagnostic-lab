@@ -1,3 +1,7 @@
+/* ==========================================
+   WHY CHOOSE US
+========================================== */
+
 .why{
     padding:100px 8%;
     background:#f8fcfd;
@@ -6,91 +10,389 @@
 .why-container{
     max-width:1300px;
     margin:auto;
+
     display:grid;
     grid-template-columns:1.2fr .8fr;
+
     gap:70px;
     align-items:center;
 }
 
+/* ==========================================
+   LEFT CONTENT
+========================================== */
+
 .section-tag{
+    display:inline-block;
     color:#00c4cc;
     font-weight:700;
     letter-spacing:2px;
+    font-size:15px;
+    margin-bottom:15px;
 }
 
 .why-left h2{
     font-size:48px;
     color:#14395b;
-    margin:20px 0;
+    margin-bottom:20px;
+    line-height:1.2;
 }
 
 .why-left p{
     color:#666;
     line-height:30px;
+    font-size:16px;
     margin-bottom:40px;
 }
 
+/* ==========================================
+   FEATURES
+========================================== */
+
 .feature-list{
+
     display:grid;
+
     grid-template-columns:repeat(2,1fr);
+
     gap:25px;
+
 }
 
 .feature-item{
+
     display:flex;
+
     align-items:center;
+
     gap:15px;
+
     background:#fff;
-    padding:18px;
-    border-radius:16px;
-    box-shadow:0 8px 20px rgba(0,0,0,.06);
-    transition:.3s;
+
+    padding:20px;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.35s;
+
 }
 
 .feature-item:hover{
-    transform:translateY(-5px);
+
+    transform:translateY(-6px);
+
+    box-shadow:0 18px 35px rgba(0,0,0,.12);
+
 }
 
 .feature-item svg{
+
     color:#00c4cc;
+
     font-size:24px;
+
+    flex-shrink:0;
+
 }
 
+.feature-item h4{
+
+    color:#14395b;
+
+    font-size:18px;
+
+    margin-bottom:5px;
+
+}
+
+.feature-item p{
+
+    color:#666;
+
+    font-size:14px;
+
+    line-height:22px;
+
+}
+
+/* ==========================================
+   RIGHT SIDE
+========================================== */
+
 .why-right{
+
     display:grid;
+
     gap:25px;
+
 }
 
 .stat-card{
-    background:white;
+
+    background:#fff;
+
     padding:35px;
-    border-radius:25px;
+
+    border-radius:22px;
+
     text-align:center;
+
     box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-6px);
+
 }
 
 .stat-card h2{
-    font-size:45px;
+
     color:#00c4cc;
+
+    font-size:44px;
+
+    font-weight:800;
+
 }
 
 .stat-card p{
-    color:#555;
+
+    color:#666;
+
     margin-top:10px;
+
+    font-size:15px;
+
 }
 
-@media(max-width:992px){
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width:992px){
+
+.why{
+
+    padding:80px 5%;
+
+}
 
 .why-container{
-grid-template-columns:1fr;
+
+    grid-template-columns:1fr;
+
+    gap:50px;
+
 }
 
-.feature-list{
-grid-template-columns:1fr;
+.why-left{
+
+    text-align:center;
+
 }
 
 .why-left h2{
-font-size:36px;
+
+    font-size:38px;
+
+}
+
+.feature-list{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.why-right{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width:768px){
+
+.why{
+
+    padding:70px 20px;
+
+}
+
+.why-left h2{
+
+    font-size:32px;
+
+}
+
+.why-left p{
+
+    font-size:15px;
+
+    line-height:28px;
+
+}
+
+.feature-list{
+
+    grid-template-columns:1fr;
+
+    gap:18px;
+
+}
+
+.feature-item{
+
+    text-align:left;
+
+    padding:18px;
+
+}
+
+.why-right{
+
+    grid-template-columns:1fr;
+
+}
+
+.stat-card{
+
+    padding:28px;
+
+}
+
+.stat-card h2{
+
+    font-size:36px;
+
+}
+
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width:480px){
+
+.why{
+
+    padding:60px 16px;
+
+}
+
+.section-tag{
+
+    font-size:13px;
+
+}
+
+.why-left h2{
+
+    font-size:28px;
+
+}
+
+.why-left p{
+
+    font-size:14px;
+
+    line-height:26px;
+
+}
+
+.feature-item{
+
+    flex-direction:column;
+
+    text-align:center;
+
+    gap:12px;
+
+}
+
+.feature-item svg{
+
+    font-size:28px;
+
+}
+
+.feature-item h4{
+
+    font-size:17px;
+
+}
+
+.feature-item p{
+
+    font-size:13px;
+
+}
+
+.stat-card{
+
+    padding:24px;
+
+}
+
+.stat-card h2{
+
+    font-size:32px;
+
+}
+
+.stat-card p{
+
+    font-size:14px;
+
+}
+
+}
+
+/* ==========================================
+   LARGE DESKTOP
+========================================== */
+
+@media (min-width:1600px){
+
+.why-container{
+
+    max-width:1450px;
+
+}
+
+.why-left h2{
+
+    font-size:56px;
+
+}
+
+.feature-item{
+
+    padding:24px;
+
+}
+
+.stat-card{
+
+    padding:40px;
+
+}
+
+.stat-card h2{
+
+    font-size:52px;
+
 }
 
 }
