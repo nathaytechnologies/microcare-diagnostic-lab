@@ -327,3 +327,253 @@
     transform: translate(-50%,12px);
   }
 }
+/* ==========================================
+   RESPONSIVE HERO
+========================================== */
+
+@media (max-width: 992px) {
+
+.hero{
+
+    padding:120px 5% 80px;
+    min-height:auto;
+
+}
+
+.hero-container{
+
+    grid-template-columns:1fr;
+    gap:50px;
+
+}
+
+.hero-left{
+
+    text-align:center;
+
+}
+
+.hero-left p{
+
+    max-width:100%;
+
+}
+
+.hero-buttons{
+
+    justify-content:center;
+    flex-wrap:wrap;
+
+}
+
+.hero-features{
+
+    justify-content:center;
+
+}
+
+.hero-right{
+
+    order:-1;
+    margin-top:20px;
+
+}
+
+.doctor-image{
+
+    width:340px;
+
+}
+
+.badge1{
+
+    top:0;
+    right:20px;
+
+}
+
+.badge2{
+
+    bottom:120px;
+    left:10px;
+
+}
+
+.stats-card{
+
+    position:relative;
+
+    left:0;
+    top:20px;
+
+    width:100%;
+
+    justify-content:space-around;
+
+}
+
+.floating-card{
+
+    position:relative;
+
+    bottom:0;
+    right:0;
+
+    margin-top:20px;
+
+}
+
+.hero-bottom-bar{
+
+    position:relative;
+
+    margin-top:50px;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.scroll-indicator{
+
+    display:none;
+
+}
+
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width:768px){
+
+.hero{
+
+    padding:110px 20px 50px;
+
+}
+
+.hero-left h1{
+
+    font-size:42px;
+
+    line-height:1.2;
+
+}
+
+.hero-left p{
+
+    font-size:16px;
+
+}
+
+.hero-tag{
+
+    font-size:14px;
+
+    padding:10px 18px;
+
+}
+
+.hero-buttons{
+
+    flex-direction:column;
+
+    width:100%;
+
+}
+
+.primary-btn,
+.secondary-btn{
+
+    width:100%;
+    justify-content:center;
+
+}
+
+.doctor-image{
+
+    width:280px;
+
+}
+
+.badge{
+
+    font-size:13px;
+    padding:10px 18px;
+
+}
+
+.stats-card{
+
+    flex-direction:column;
+
+    gap:15px;
+
+    text-align:center;
+
+}
+
+.floating-card{
+
+    width:100%;
+
+}
+
+}
+
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width:480px){
+
+.hero-left h1{
+
+    font-size:34px;
+
+}
+
+.hero-left p{
+
+    font-size:15px;
+
+}
+
+.doctor-image{
+
+    width:220px;
+
+}
+
+.hero-features{
+
+    flex-direction:column;
+    align-items:center;
+
+}
+
+.badge1,
+.badge2{
+
+    display:none;
+
+}
+
+.hero-bottom-bar{
+
+    padding:20px;
+
+}
+
+.hero-bottom-bar div{
+
+    justify-content:center;
+
+}
+
+}
