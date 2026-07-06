@@ -83,7 +83,7 @@ function Navbar() {
             className="primary-btn"
             onClick={() => setMenuOpen(false)}
           >
-            Book Appointment
+            Book now
           </Link>
 
           <a
